@@ -25,7 +25,7 @@ section .jumbotron {
   padding: clamp(1.25rem, 5vw, 3rem);
   border: 2px solid var(--line);
   border-radius: 0;
-  box-shadow: 3px 3px #44283e, 6px 6px #100b19;
+  box-shadow: 5px 5px #613a55, 10px 10px #0e0915;
   background: var(--surface);
 }
 .jumbotron .container { max-width: none; padding: 0; }
@@ -43,7 +43,7 @@ section .jumbotron {
 
 #Home .jumbotron {
   display: grid;
-  align-items: end;
+  align-items: start;
   min-height: clamp(12rem, 27vw, 17rem);
   background: #241730;
   border-top: 8px solid var(--line);
